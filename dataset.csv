@@ -1,0 +1,14 @@
+name,department,salary,age,performance_score,join_date,city,sales_amount
+John Smith,Sales,75000,32,4.5,2023-01-15,New York,125000
+Sarah Johnson,Marketing,68000,28,4.2,2023-03-20,Los Angeles,89000
+Mike Brown,Sales,82000,35,4.8,2022-11-10,Chicago,142000
+Emily Davis,Engineering,95000,29,4.9,2023-02-05,Austin,0
+David Wilson,Sales,71000,41,4.1,2022-08-14,New York,98000
+Lisa Anderson,Marketing,64000,26,3.9,2023-04-01,Seattle,67000
+Tom Martinez,Sales,79000,38,4.6,2022-12-03,Chicago,118000
+Rachel Lee,Engineering,105000,31,5.0,2023-01-20,Austin,0
+Kevin Taylor,Sales,68000,29,4.3,2023-02-28,Los Angeles,105000
+Amanda White,Marketing,72000,33,4.4,2022-09-15,New York,91000
+Chris Green,Sales,85000,36,4.7,2022-10-01,Chicago,135000
+Jessica Black,Engineering,98000,30,4.8,2023-01-10,Austin,0
+,,,,,,,
